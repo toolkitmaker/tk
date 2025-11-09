@@ -1,0 +1,20 @@
+# Production Toolkit Requirements
+# Core dependencies for production-ready tools
+
+# Core Python Standard Library (no install needed)
+# - os, sys, json, sqlite3, shutil, base64, re, winreg, subprocess
+# - threading, time, datetime, pathlib, typing, hashlib, argparse
+# - platform, ctypes, signal, queue, asyncio, dataclasses
+
+# Required Third-Party Packages
+colorama>=0.4.6          # Colored terminal output
+psutil>=5.9.0            # Process and system utilities
+
+# Optional but Recommended
+cryptography>=41.0.0      # C2 encryption (optional)
+psycopg2-binary>=2.9.9   # PostgreSQL support (optional)
+
+# Development/Testing (optional)
+# pytest>=7.4.0
+# pytest-cov>=4.1.0
+

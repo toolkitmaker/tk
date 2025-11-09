@@ -1,0 +1,76 @@
+{
+  "usernames": [
+    "chellexmx",
+    "chellemaver",
+    "maverraver"
+  ],
+  "emails": [
+    "michellemaver@googlemail.com"
+  ],
+  "phones": [],
+  "api_keys": [],
+  "tokens": [],
+  "social_profiles": [
+    {
+      "platform": "Instagram",
+      "username": "chellemaver",
+      "url": "https://www.instagram.com/chellemaver/",
+      "display_name": "",
+      "bio": "",
+      "followers": 160,
+      "following": 140,
+      "posts": 113,
+      "verified": false,
+      "profile_image": "",
+      "external_links": [],
+      "location": "",
+      "joined_date": "",
+      "last_activity": "",
+      "contact_info": {}
+    },
+    {
+      "platform": "Instagram",
+      "username": "chellexmx",
+      "url": "https://www.instagram.com/chellexmx/",
+      "display_name": "",
+      "bio": "",
+      "followers": 0,
+      "following": 0,
+      "posts": 4,
+      "verified": false,
+      "profile_image": "",
+      "external_links": [],
+      "location": "",
+      "joined_date": "",
+      "last_activity": "",
+      "contact_info": {}
+    },
+    {
+      "platform": "Instagram",
+      "username": "maverraver",
+      "url": "https://www.instagram.com/maverraver/",
+      "display_name": "",
+      "bio": "",
+      "followers": 0,
+      "following": 8,
+      "posts": 0,
+      "verified": false,
+      "profile_image": "",
+      "external_links": [],
+      "location": "",
+      "joined_date": "",
+      "last_activity": "",
+      "contact_info": {}
+    }
+  ],
+  "downloads": [
+    "downloads\\manifest.json"
+  ],
+  "keywords": [],
+  "ai_insights": {},
+  "timestamp": "2025-11-07T00:18:43.911656",
+  "domains": [
+    "googlemail.com"
+  ],
+  "breaches": []
+}

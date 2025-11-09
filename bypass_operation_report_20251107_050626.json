@@ -1,0 +1,162 @@
+{
+  "session_id": "a39af1af2e40fe60",
+  "timestamp": "2025-11-07T05:06:26.764564",
+  "system_info": {
+    "hostname": "LX15PRO",
+    "username": "jamie",
+    "domain": "LX15PRO",
+    "is_admin": 0
+  },
+  "targets_discovered": 4,
+  "bypass_results": {
+    "timestamp": "2025-11-07T05:04:29.954095",
+    "session_id": "a39af1af2e40fe60",
+    "targets_processed": 3,
+    "successful_bypasses": 3,
+    "failed_bypasses": 1,
+    "methods_used": [
+      "preferences_patching",
+      "binary_patching",
+      "database_patching",
+      "registry_patching"
+    ],
+    "detailed_results": {
+      "Adobe": {
+        "target": "Adobe",
+        "timestamp": "2025-11-07T05:04:29.964090",
+        "methods_used": [
+          "database_patching",
+          "database_patching",
+          "preferences_patching",
+          "preferences_patching",
+          "preferences_patching",
+          "preferences_patching",
+          "registry_patching"
+        ],
+        "files_modified": [
+          "C:\\Users\\jamie\\AppData\\Local\\Adobe\\AdobeSync\\CoreSync\\590ce323772dfd1eb799b6c74825b681.db",
+          "C:\\Users\\jamie\\AppData\\Local\\Adobe\\ACPLocal.Next\\CommonDB\\1\\acplnext-common.db",
+          "C:\\Users\\jamie\\AppData\\Local\\Adobe\\CoreSync\\cache_config.xml",
+          "C:\\Users\\jamie\\AppData\\Roaming\\Adobe\\CCX Welcome\\settings.json",
+          "C:\\Users\\jamie\\AppData\\Roaming\\Adobe\\UPI\\UPIC\\Preferences.json",
+          "C:\\Users\\jamie\\AppData\\Roaming\\Adobe\\Creative Cloud Libraries\\LIBS\\settings.json"
+        ],
+        "success": true,
+        "processes_terminated": 0,
+        "backups_created": 25
+      },
+      "Microsoft": {
+        "success": false,
+        "error": "[WinError 1224] The requested operation cannot be performed on a file with a user-mapped section open"
+      },
+      "Steam": {
+        "target": "Steam",
+        "timestamp": "2025-11-07T05:06:01.610136",
+        "methods_used": [
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "registry_patching"
+        ],
+        "files_modified": [
+          "C:\\Program Files (x86)\\Steam\\gameoverlayui.exe",
+          "C:\\Program Files (x86)\\Steam\\gameoverlayui64.exe",
+          "C:\\Program Files (x86)\\Steam\\steam.exe",
+          "C:\\Program Files (x86)\\Steam\\steamerrorreporter.exe",
+          "C:\\Program Files (x86)\\Steam\\steamerrorreporter64.exe",
+          "C:\\Program Files (x86)\\Steam\\steamsysinfo.exe",
+          "C:\\Program Files (x86)\\Steam\\streaming_client.exe",
+          "C:\\Program Files (x86)\\Steam\\uninstall.exe",
+          "C:\\Program Files (x86)\\Steam\\WriteMiniDump.exe",
+          "C:\\Program Files (x86)\\Steam\\bin\\drivers.exe",
+          "C:\\Program Files (x86)\\Steam\\bin\\fossilize-replay.exe",
+          "C:\\Program Files (x86)\\Steam\\bin\\fossilize-replay64.exe",
+          "C:\\Program Files (x86)\\Steam\\bin\\gldriverquery.exe",
+          "C:\\Program Files (x86)\\Steam\\bin\\gldriverquery64.exe",
+          "C:\\Program Files (x86)\\Steam\\bin\\secure_desktop_capture.exe",
+          "C:\\Program Files (x86)\\Steam\\bin\\steamservice.exe",
+          "C:\\Program Files (x86)\\Steam\\bin\\steamxboxutil.exe",
+          "C:\\Program Files (x86)\\Steam\\bin\\steamxboxutil64.exe",
+          "C:\\Program Files (x86)\\Steam\\bin\\steam_monitor.exe",
+          "C:\\Program Files (x86)\\Steam\\bin\\vulkandriverquery.exe",
+          "C:\\Program Files (x86)\\Steam\\bin\\vulkandriverquery64.exe",
+          "C:\\Program Files (x86)\\Steam\\bin\\x64launcher.exe",
+          "C:\\Program Files (x86)\\Steam\\bin\\x86launcher.exe",
+          "C:\\Program Files (x86)\\Steam\\bin\\cef\\cef.win7\\steamwebhelper.exe",
+          "C:\\Program Files (x86)\\Steam\\bin\\cef\\cef.win7x64\\steamwebhelper.exe"
+        ],
+        "success": true,
+        "processes_terminated": 0,
+        "backups_created": 26
+      },
+      "Perplexity": {
+        "target": "Perplexity",
+        "timestamp": "2025-11-07T05:06:15.360153",
+        "methods_used": [
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "binary_patching",
+          "preferences_patching",
+          "preferences_patching",
+          "registry_patching"
+        ],
+        "files_modified": [
+          "C:\\Users\\jamie\\AppData\\Local\\Programs\\Perplexity\\Perplexity_patched.exe",
+          "C:\\Users\\jamie\\AppData\\Local\\Perplexity\\Comet\\Application\\chrome_proxy.exe",
+          "C:\\Users\\jamie\\AppData\\Local\\Perplexity\\Comet\\Application\\comet.exe",
+          "C:\\Users\\jamie\\AppData\\Local\\Perplexity\\Comet\\Application\\141.0.7390.23969\\chrome_pwa_launcher.exe",
+          "C:\\Users\\jamie\\AppData\\Local\\Perplexity\\Comet\\Application\\141.0.7390.23969\\elevated_tracing_service.exe",
+          "C:\\Users\\jamie\\AppData\\Local\\Perplexity\\Comet\\Application\\141.0.7390.23969\\elevation_service.exe",
+          "C:\\Users\\jamie\\AppData\\Local\\Perplexity\\Comet\\Application\\141.0.7390.23969\\notification_helper.exe",
+          "C:\\Users\\jamie\\AppData\\Local\\Perplexity\\Comet\\Application\\141.0.7390.23969\\Installer\\setup.exe",
+          "C:\\Users\\jamie\\AppData\\Local\\perplexity-updater\\installer.exe",
+          "C:\\Users\\jamie\\AppData\\Local\\Perplexity\\Comet\\User Data\\Default\\Extensions\\ghbmnnjooekpmoecnnnilnnbdlolhkhi\\1.96.1_0\\dasherSettingSchema.json",
+          "C:\\Users\\jamie\\AppData\\Roaming\\Perplexity\\config.json"
+        ],
+        "success": true,
+        "processes_terminated": 4,
+        "backups_created": 13
+      }
+    }
+  },
+  "active_components": {
+    "bypass_engine": false,
+    "network_interceptor": true,
+    "reverse_shell": true
+  },
+  "configuration": {
+    "auto_discover_targets": true,
+    "auto_execute_bypasses": true,
+    "maintain_persistence": true,
+    "enable_network_interception": true,
+    "stealth_operations": true
+  }
+}
