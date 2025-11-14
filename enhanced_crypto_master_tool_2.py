@@ -3,7 +3,6 @@
 ENHANCED CRYPTO MASTER TOOL - With Browser Popup Integration
 Ultimate Cryptocurrency Targeting & Scraping Suite with automatic browser popup for better results
 """
-import ascensio
 import csv
 import aiohttp
 import json
@@ -12,7 +11,6 @@ import os
 import argparse
 import random
 from datetime import datetime
-import aiohttp
 from urllib.parse import urljoin, urlparse, parse_qs, quote
 from bs4 import BeautifulSoup
 import concurrent.futures
@@ -4500,7 +4498,7 @@ Return ONLY the payload string, no explanations."""
             cursor.execute("""
                 INSERT INTO findings (scan_session_id, timestamp, type, severity, url, category, match_value, description, context_snippet, raw_details)
                 VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-            ''', (
+            """, (
                 finding_data['scan_session_id'],
                 finding_data['timestamp'],
                 finding_data['type'],
@@ -4511,7 +4509,7 @@ Return ONLY the payload string, no explanations."""
                 finding_data['description'],
                 finding_data['context_snippet'],
                 finding_data['raw_details']
-            )
+            ))
             conn.commit()
 
     def _save_finding(self, finding):

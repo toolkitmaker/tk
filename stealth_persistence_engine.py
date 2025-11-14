@@ -835,3 +835,4 @@ if __name__ == "__main__":
     finally:
         # Cleanup (uncomment for testing)
         # engine.cleanup_persistence()
+        pass
