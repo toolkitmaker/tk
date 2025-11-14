@@ -12,7 +12,7 @@ import sqlite3
 import shutil
 import base64
 import re
-import winreg
+import platform
 import psutil
 import subprocess
 from pathlib import Path
@@ -22,6 +22,17 @@ import datetime
 import hashlib
 import threading
 import time
+
+# Windows-specific imports
+if platform.system() == 'Windows':
+    try:
+        import winreg
+        WINREG_AVAILABLE = True
+    except ImportError:
+        WINREG_AVAILABLE = False
+else:
+    WINREG_AVAILABLE = False
+    winreg = None
 
 init(autoreset=True)
 
@@ -688,13 +699,11 @@ class UniversalBypassEngine:
     
     def patch_registry(self, registry_config: Dict) -> bool:
         """Apply comprehensive registry patches"""
-        print(f"{Fore.CYAN}[*] Applying registry patches...{Style.RESET_ALL}")
-        
-        try:
-            import winreg
-        except ImportError:
+        if not WINREG_AVAILABLE:
             print(f"{Fore.RED}[!] Registry patching not available on this platform{Style.RESET_ALL}")
             return False
+        
+        print(f"{Fore.CYAN}[*] Applying registry patches...{Style.RESET_ALL}")
         
         # Registry paths for target application
         reg_paths = [
